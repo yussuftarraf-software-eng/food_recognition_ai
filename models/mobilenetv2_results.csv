@@ -1,0 +1,2 @@
+Model,Accuracy,Precision (macro),Recall (macro),F1 (macro),Parameters,Model size (MB),Training time (min),Epochs,Inference (ms/image)
+mobilenetv2,0.728,0.7346,0.728,0.7292,2283604,23.2878,6.347,26,0.8684
