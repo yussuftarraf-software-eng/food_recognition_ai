@@ -1,0 +1,14 @@
+﻿dataset/
+data/food20/
+data/processed/
+images/
+*.h5
+*.pt
+*.pth
+*.keras
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
