@@ -1,0 +1,1 @@
+{"Model": "MobileNetV2_ft", "Accuracy": 0.7476666666666667, "Precision (macro)": 0.7648082945112106, "Recall (macro)": 0.7476666666666666, "F1 (macro)": 0.7494014196202705, "Parameters": 2283604, "Model size (MB)": 22.39544677734375, "Training time (min)": 4.915527021884918, "Epochs": 21, "Inference (ms/image)": 1.3572325999897052}
