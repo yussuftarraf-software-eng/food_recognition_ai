@@ -1,0 +1,1 @@
+{"Model": "ResNet50_ft", "Accuracy": 0.7203333333333334, "Precision (macro)": 0.7270798717055673, "Recall (macro)": 0.7203333333333335, "F1 (macro)": 0.7210510732978498, "Parameters": 23628692, "Model size (MB)": 116.7967529296875, "Training time (min)": 24.891620083649954, "Epochs": 35, "Inference (ms/image)": 2.9626202000654303}
