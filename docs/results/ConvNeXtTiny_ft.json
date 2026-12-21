@@ -1,0 +1,1 @@
+{"Model": "ConvNeXtTiny_ft", "Accuracy": 0.777, "Precision (macro)": 0.7800631756451761, "Recall (macro)": 0.7769999999999999, "F1 (macro)": 0.7775400458747186, "Parameters": 27835508, "Model size (MB)": 179.00259399414062, "Training time (min)": 27.223280676205952, "Epochs": 25, "Inference (ms/image)": 4.811880666665578}
