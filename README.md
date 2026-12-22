@@ -7,7 +7,9 @@ Basic of AI Skills team project, Computer Vision track. The goal is to recognize
 - **Dataset:** `food20`, 20 food classes with 1000 JPG images each. Source: _add the dataset source_
 - **Split:** 70% train, 15% validation, 15% test, stratified, seed 42
 - **Preprocessing:** center crop, resize to 224×224, CLAHE (OpenCV), model-specific scaling. Augmentation is used on training data only
-- **Baselines:** MLP and a small custom CNN
+- **Baselines** (trained from scratch, Adam, learning rate 0.001, batch size 64, up to 30 epochs, early stopping):
+  - MLP: images downsampled to 64×64, two dense layers (512 and 256) with dropout
+  - Custom CNN: four convolution blocks, global average pooling and dropout (about 395K parameters)
 - **Transfer learning:** MobileNetV2, DenseNet121, EfficientNetB0, ResNet50, ConvNeXt-Tiny (feature extraction, then fine-tuning)
 
 ## Results (test set)
@@ -17,8 +19,12 @@ Basic of AI Skills team project, Computer Vision track. The goal is to recognize
 | EfficientNetB0 | 75.8% | 0.759 | 4.08M | 14.8 min | 1.86 ms |
 | DenseNet121 | 71.2% | 0.712 | 7.06M | 16.3 min | 1.89 ms |
 | MobileNetV2 | 70.1% | 0.701 | 2.28M | 13.0 min | 1.29 ms |
+| Custom CNN (baseline) | 27.9% | 0.260 | 0.39M | 2.9 min | 1.14 ms |
+| MLP (baseline) | 11.5% | 0.058 | 6.43M | 9.2 min | 1.19 ms |
 
-MLP, custom CNN, ResNet50 and ConvNeXt-Tiny results are pending. MobileNetV2 is due for a rerun with the current loss function.
+Transfer learning gives a large gain: EfficientNetB0 is about 48 points more accurate than the custom CNN. The MLP is barely above random guessing (5%).
+
+ResNet50 and ConvNeXt-Tiny results are pending. MobileNetV2 is due for a rerun with the current loss function.
 
 ## Project structure
 
